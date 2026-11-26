@@ -17,6 +17,13 @@ class Settings:
 		self.bullet_color = (60, 60, 60)
 		self.bullets_allowed = 3
 
+		# Alien bullet settings
+		self.alien_bullet_width = 3
+		self.alien_bullet_height = 15
+		self.alien_bullet_color = (220, 40, 40)
+		self.alien_bullet_speed = 2.0
+		self.alien_fire_interval = 1000
+
 		# Alien settings
 		self.fleet_drop_speed = 10
 
